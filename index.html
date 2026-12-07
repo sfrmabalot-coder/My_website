@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Franklyn Mabalot | Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progressBar"></div>
+<header>
+  <a href="#home" class="logo"><i class="fas fa-code"></i><span>Franklyn Mabalot</span></a>
+  <nav>
+    <button type="button" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <div class="content">
+    <h1>Franklyn Mabalot</h1>
+    <h2>I'm a <span class="typing-text">Computer Science Student</span></h2>
+    <p>I'm a first-year Computer Science student passionate about technology, programming, and web development. I enjoy solving problems and building projects that put what I learn into practice. My goal is to grow in both front-end and back-end development and create useful, meaningful solutions.</p>
+    <div class="cta-buttons">
+      <a href="#projects" class="btn btn-primary"><i class="fas fa-code"></i> View Projects</a>
+      <a href="#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Contact Me</a>
+    </div>
+    <div class="social-icons">
+      <a href="https://github.com" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://linkedin.com" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://facebook.com" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+    </div>
+  </div>
+  <div class="profile-container">
+    <div class="border-outer"></div><div class="border-middle"></div><div class="border-inner"></div><div class="border-container"></div>
+    <div class="pulse-ring"></div><div class="pulse-ring"></div><div class="pulse-ring"></div>
+    <img src="Profile.jpg" alt="Profile Picture" class="Profile-img">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="block" id="about">
+  <div class="wrap">
+    <div class="heading reveal"><span class="subtitle">ABOUT ME</span><h2>Getting to Know <span>Me</span></h2></div>
+    <div class="about-grid reveal">
+      <div class="about-text">
+        <p class="lead">Hello! I'm Franklyn Mabalot, a first-year Bachelor of Science in Computer Science student with a passion for programming, technology, and web development.</p>
+        <p>I am currently exploring the world of computer science, learning how websites and applications are built, and developing my programming skills one step at a time. My journey as a developer is just beginning, but I am determined to improve my knowledge, solve challenging problems, and turn my ideas into real digital projects.</p>
+        <p>I believe that becoming a great programmer requires consistency, patience, creativity, and a willingness to learn from mistakes.</p>
+      </div>
+      <div class="about-goals">
+        <h3>My Goals</h3>
+        <div class="goal"><i class="fas fa-check-circle"></i> Become proficient in programming.</div>
+        <div class="goal"><i class="fas fa-check-circle"></i> Build real-world software projects.</div>
+        <div class="goal"><i class="fas fa-check-circle"></i> Improve my web development skills.</div>
+        <div class="goal"><i class="fas fa-check-circle"></i> Develop strong problem-solving skills.</div>
+        <div class="goal"><i class="fas fa-check-circle"></i> Become a professional software developer.</div>
+      </div>
+    </div>
+    <div class="cards3">
+      <div class="card reveal"><div class="icon"><i class="fas fa-graduation-cap"></i></div><h3>Education</h3><p>Pursuing a Bachelor of Science in Computer Science, learning the foundations of programming, algorithms, and computer systems.</p></div>
+      <div class="card reveal"><div class="icon"><i class="fas fa-laptop-code"></i></div><h3>Programming</h3><p>I enjoy learning programming languages, writing code, debugging errors, and understanding how software works behind the scenes.</p></div>
+      <div class="card reveal"><div class="icon"><i class="fas fa-lightbulb"></i></div><h3>My Vision</h3><p>To become a skilled software developer who creates useful applications, innovative websites, and meaningful solutions through technology.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="block alt" id="projects">
+  <div class="wrap">
+    <div class="heading reveal"><span class="subtitle">MY CREATIVE WORK</span><h2>My <span>Projects</span></h2>
+      <p>Projects I have created while learning programming and web development.</p></div>
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="web">Web Development</button>
+      <button class="filter-btn" data-filter="java">Java</button>
+      <button class="filter-btn" data-filter="other">Other</button>
+    </div>
+    <div class="projects-container">
+      <div class="project-card" data-category="web"><div class="project-image"><i class="fas fa-globe"></i></div><div class="project-content">
+        <span class="cat">Web Development</span><h3>Personal Portfolio</h3>
+        <p>A personal portfolio website to introduce myself, showcase my skills, and display my programming projects.</p>
+        <div class="tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <div class="links"><a href="#home" class="pbtn"><i class="fas fa-eye"></i> View Project</a><a href="https://github.com" class="gbtn"><i class="fab fa-github"></i> Source Code</a></div></div></div>
+      <div class="project-card" data-category="java"><div class="project-image"><i class="fas fa-calculator"></i></div><div class="project-content">
+        <span class="cat">Java Programming</span><h3>Simple Calculator</h3>
+        <p>A beginner-friendly calculator that performs basic mathematical operations using Java.</p>
+        <div class="tech"><span>Java</span><span>JOptionPane</span></div>
+        <div class="links"><a href="SimpleCalculator.java" class="pbtn"><i class="fas fa-eye"></i> View Project</a><a href="https://github.com" class="gbtn"><i class="fab fa-github"></i> Source Code</a></div></div></div>
+      <div class="project-card" data-category="web"><div class="project-image"><i class="fas fa-user"></i></div><div class="project-content">
+        <span class="cat">Web Development</span><h3>Student Information Page</h3>
+        <p>A simple webpage that displays student information, educational background, and personal interests.</p>
+        <div class="tech"><span>HTML</span><span>CSS</span></div>
+        <div class="links"><a href="#about" class="pbtn"><i class="fas fa-eye"></i> View Project</a><a href="https://github.com" class="gbtn"><i class="fab fa-github"></i> Source Code</a></div></div></div>
+      <div class="project-card" data-category="other"><div class="project-image"><i class="fas fa-gamepad"></i></div><div class="project-content">
+        <span class="cat">Game Development</span><h3>My First Game</h3>
+        <p>A small game project created to explore game development, programming logic, and interactive experiences.</p>
+        <div class="tech"><span>Game Development</span><span>Programming</span></div>
+        <div class="links"><a href="https://create.roblox.com/dashboard/creations/experiences/10780411995/overview" class="pbtn"><i class="fas fa-eye"></i> View Project</a><a href="https://github.com" class="gbtn"><i class="fab fa-github"></i> Source Code</a></div></div></div>
+    </div>
+    <p class="no-projects">No projects found in this category.</p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="block" id="skills">
+  <div class="wrap">
+    <div class="heading reveal"><span class="subtitle">WHAT I KNOW</span><h2>My <span>Skills</span></h2>
+      <p>Technologies and tools I am currently learning and using as a Computer Science student.</p></div>
+    <div class="skills-grid">
+      <div class="skill-card"><div class="sicon" style="color:#e34f26;background:rgba(227,79,38,.12)"><i class="fab fa-html5"></i></div><h3>HTML</h3><p>Building the structure and content of modern websites.</p><div class="pinfo"><span>Beginner</span><span>60%</span></div><div class="pbar"><div class="pfill" data-progress="60"></div></div></div>
+      <div class="skill-card"><div class="sicon" style="color:#1572b6;background:rgba(21,114,182,.12)"><i class="fab fa-css3-alt"></i></div><h3>CSS</h3><p>Designing responsive layouts, animations, and website styles.</p><div class="pinfo"><span>Beginner</span><span>50%</span></div><div class="pbar"><div class="pfill" data-progress="50"></div></div></div>
+      <div class="skill-card"><div class="sicon" style="color:#f7df1e;background:rgba(247,223,30,.12)"><i class="fab fa-js"></i></div><h3>JavaScript</h3><p>Learning to create interactive and dynamic websites.</p><div class="pinfo"><span>Beginner</span><span>30%</span></div><div class="pbar"><div class="pfill" data-progress="30"></div></div></div>
+      <div class="skill-card"><div class="sicon" style="color:#f89820;background:rgba(248,152,32,.12)"><i class="fab fa-java"></i></div><h3>Java</h3><p>Practicing programming fundamentals, logic, and object-oriented programming.</p><div class="pinfo"><span>Beginner</span><span>40%</span></div><div class="pbar"><div class="pfill" data-progress="40"></div></div></div>
+      <div class="skill-card"><div class="sicon" style="color:#fff;background:rgba(255,255,255,.08)"><i class="fab fa-github"></i></div><h3>GitHub</h3><p>Learning to manage projects and share code online.</p><div class="pinfo"><span>Beginner</span><span>35%</span></div><div class="pbar"><div class="pfill" data-progress="35"></div></div></div>
+      <div class="skill-card"><div class="sicon" style="color:#007acc;background:rgba(0,122,204,.12)"><i class="fas fa-code"></i></div><h3>VS Code</h3><p>Using a code editor to develop, debug, and improve my projects.</p><div class="pinfo"><span>Beginner</span><span>65%</span></div><div class="pbar"><div class="pfill" data-progress="65"></div></div></div>
+    </div>
+    <div class="learning-box reveal"><div class="icon"><i class="fas fa-lightbulb"></i></div><div><h3>Always Learning</h3><p>I believe that becoming a great developer takes time, consistency, and practice. I am continuously learning new technologies and improving my programming skills.</p></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="block alt" id="contact">
+  <div class="wrap">
+    <div class="heading reveal"><span class="subtitle">CONTACT</span><h2>Get In <span>Touch</span></h2>
+      <p>Have a project idea, a question, or an opportunity? Feel free to contact me. I'd love to hear from you!</p></div>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Let's Connect</h3>
+        <div class="info-item"><div class="icon"><i class="fas fa-envelope"></i></div><div><h4>Email</h4><p>franklynmabalot2@gmail.com</p></div></div>
+        <div class="info-item"><div class="icon"><i class="fas fa-location-dot"></i></div><div><h4>Location</h4><p>Philippines</p></div></div>
+        <div class="info-item"><div class="icon"><i class="fas fa-code"></i></div><div><h4>Interested In</h4><p>Web Development &amp; Programming</p></div></div>
+      </div>
+      <div class="contact-form-container">
+        <h3>Send Me a Message</h3>
+        <form id="contactForm">
+          <div class="input-group"><label for="name">Your Name</label><input type="text" id="name" placeholder="Enter your name" required></div>
+          <div class="input-group"><label for="email">Your Email</label><input type="email" id="email" placeholder="Enter your email" required></div>
+          <div class="input-group"><label for="subject">Subject</label><input type="text" id="subject" placeholder="Enter the subject" required></div>
+          <div class="input-group"><label for="message">Your Message</label><textarea id="message" rows="5" placeholder="Write your message here..." required></textarea></div>
+          <button type="submit" class="send-btn"><span>Send Message</span> <i class="fas fa-paper-plane"></i></button>
+          <p id="formMessage" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><p>&copy; 2026 Franklyn Mabalot. All Rights Reserved.</p></footer>
+<button id="toTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>
